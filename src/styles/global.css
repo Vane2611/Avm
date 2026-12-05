@@ -125,6 +125,10 @@ ol {
   top: var(--space-4);
 }
 
+#main-content:focus {
+  outline: none;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -147,6 +151,7 @@ ol {
 
 .section {
   padding-block: var(--section-py);
+  scroll-margin-top: 5rem;
 }
 
 .section--surface {

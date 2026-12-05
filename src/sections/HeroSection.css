@@ -1,0 +1,217 @@
+.hero {
+  padding-block: clamp(3.75rem, 7vw, 6.5rem) clamp(4.5rem, 8vw, 7rem);
+  border-bottom: var(--border-hairline);
+}
+
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.85fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero__eyebrow-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+
+.hero__eyebrow-rule {
+  width: 3rem;
+  height: 1px;
+  background-color: var(--color-border-strong);
+}
+
+.hero__name {
+  margin-bottom: var(--space-3);
+  font-family: var(--font-serif);
+  font-size: clamp(1.375rem, 1.9vw, 1.7rem);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--color-ink-secondary);
+}
+
+.hero__headline {
+  margin-bottom: var(--space-6);
+  font-size: clamp(2.75rem, 5.2vw, 4.4rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--color-espresso);
+}
+
+.hero__headline em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-ink-secondary);
+}
+
+.hero__intro {
+  margin-bottom: var(--space-8);
+  max-width: 52ch;
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  line-height: var(--leading-relaxed);
+  color: var(--color-ink-secondary);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.hero__focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding-top: var(--space-6);
+  border-top: var(--border-hairline);
+  width: 100%;
+  max-width: 34rem;
+}
+
+/* Reserved Editorial Portrait / Visual Plate */
+.hero__visual-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero__portrait-frame {
+  margin: 0;
+  width: 100%;
+  max-width: 23.5rem;
+  aspect-ratio: 4 / 5;
+  padding: var(--space-4);
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.hero__portrait-mat {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-6);
+  background-color: var(--color-bg-primary);
+  border: var(--border-hairline);
+}
+
+.hero__corner {
+  position: absolute;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-color: var(--color-taupe);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.hero__corner--tl {
+  top: 0.5rem;
+  left: 0.5rem;
+  border-width: 1px 0 0 1px;
+}
+
+.hero__corner--tr {
+  top: 0.5rem;
+  right: 0.5rem;
+  border-width: 1px 1px 0 0;
+}
+
+.hero__corner--bl {
+  bottom: 0.5rem;
+  left: 0.5rem;
+  border-width: 0 0 1px 1px;
+}
+
+.hero__corner--br {
+  bottom: 0.5rem;
+  right: 0.5rem;
+  border-width: 0 1px 1px 0;
+}
+
+.hero__portrait-center {
+  margin-block: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+}
+
+.hero__monogram {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(2.75rem, 4vw, 3.5rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--color-taupe);
+  line-height: 1;
+}
+
+.hero__plate-label {
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-ink-secondary);
+}
+
+.hero__portrait-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding-top: var(--space-4);
+  border-top: var(--border-hairline);
+}
+
+.hero__caption-name {
+  font-family: var(--font-serif);
+  font-size: var(--text-md);
+  font-weight: 500;
+  color: var(--color-espresso);
+}
+
+.hero__caption-role {
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ink-secondary);
+}
+
+@media (max-width: 960px) {
+  .hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-10);
+  }
+
+  .hero__visual-wrap {
+    justify-content: flex-start;
+  }
+
+  .hero__portrait-frame {
+    max-width: 21rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-block: var(--space-10) var(--space-12);
+  }
+
+  .hero__portrait-frame {
+    max-width: 100%;
+    aspect-ratio: 5 / 6;
+  }
+}
