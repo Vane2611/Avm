@@ -1,42 +1,13 @@
 import { MotionConfig } from 'framer-motion';
 import { Footer } from './components/layout/Footer';
 import { Navbar } from './components/layout/Navbar';
-import { MotionReveal } from './components/ui/MotionReveal';
-import { SectionHeader } from './components/ui/SectionHeader';
 import { SkipLink } from './components/ui/SkipLink';
 import { AboutSection } from './sections/AboutSection';
+import { ContactSection } from './sections/ContactSection';
+import { EducationSection } from './sections/EducationSection';
 import { HeroSection } from './sections/HeroSection';
 import { ProjectsSection } from './sections/ProjectsSection';
 import { SkillsSection } from './sections/SkillsSection';
-
-interface SectionPlaceholder {
-  id: string;
-  index: string;
-  eyebrow: string;
-  title: string;
-  description: string;
-  surface?: boolean;
-}
-
-const upcomingSections: SectionPlaceholder[] = [
-  {
-    id: 'experience',
-    index: '04',
-    eyebrow: 'Background',
-    title: 'Experience & education',
-    description:
-      'Section shell reserved for Milestone 5 — verified engineering experience and academic credentials.',
-  },
-  {
-    id: 'contact',
-    index: '05',
-    eyebrow: 'Correspondence',
-    title: 'Get in touch',
-    description:
-      'Section shell reserved for Milestone 5 — direct contact channels and verified correspondence links.',
-    surface: true,
-  },
-];
 
 export default function App() {
   return (
@@ -49,28 +20,8 @@ export default function App() {
         <AboutSection />
         <SkillsSection />
         <ProjectsSection />
-
-        {upcomingSections.map((section) => (
-          <section
-            key={section.id}
-            id={section.id}
-            className={`section ${section.surface ? 'section--surface' : ''}`}
-            aria-labelledby={`${section.id}-heading`}
-          >
-            <div className="container">
-              <MotionReveal>
-                <SectionHeader
-                  index={section.index}
-                  eyebrow={section.eyebrow}
-                  title={section.title}
-                  description={section.description}
-                  headingId={`${section.id}-heading`}
-                  align="split"
-                />
-              </MotionReveal>
-            </div>
-          </section>
-        ))}
+        <EducationSection />
+        <ContactSection />
       </main>
 
       <Footer />

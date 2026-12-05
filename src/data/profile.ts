@@ -7,11 +7,16 @@ export const profile: Profile = {
   summary:
     'Full-stack software engineer focused on dependable web architectures, practical problem-solving, applied AI and data-driven solutions.',
   githubUrl: 'https://github.com/Vane2611',
+  email: 'vanemeta205@gmail.com',
   socialLinks: [
     {
       label: 'GitHub',
       href: 'https://github.com/Vane2611',
       handle: '@Vane2611',
+    },
+    {
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/vane-meta-89894432a',
     },
   ],
 };

@@ -56,29 +56,23 @@ export interface Project {
   linkStatusNote?: string;
 }
 
-export interface ExperienceItem {
-  id: string;
-  role: string;
-  organization: string;
-  period: string;
-  location?: string;
-  summary: string;
-  highlights: string[];
-}
-
 export interface EducationItem {
   id: string;
   credential: string;
   institution: string;
   period: string;
   focus?: string;
-  details?: string[];
 }
 
 export interface ContactInfo {
+  index: string;
+  eyebrow: string;
   heading: string;
   prompt: string;
-  email?: string;
+  email: string;
+  phone: string;
+  linkedinUrl: string;
+  linkedinLabel: string;
   githubUrl: string;
-  linkedinUrl?: string;
+  githubLabel: string;
 }
