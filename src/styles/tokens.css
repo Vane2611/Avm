@@ -16,7 +16,7 @@
   --color-ink-primary: var(--color-espresso);
   /* Darkened warm umber ensures >= 4.5:1 WCAG AA contrast for small text on Ivory/Cream */
   --color-ink-secondary: #5C4B3F;
-  /* Taupe reserved for large display accents, icons, and decorative eyebrows */
+  /* Taupe reserved for large display accents, icons and decorative eyebrows */
   --color-ink-muted: var(--color-taupe);
   --color-ink-inverse: var(--color-cream);
 

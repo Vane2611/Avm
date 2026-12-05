@@ -4,7 +4,9 @@ import { Navbar } from './components/layout/Navbar';
 import { MotionReveal } from './components/ui/MotionReveal';
 import { SectionHeader } from './components/ui/SectionHeader';
 import { SkipLink } from './components/ui/SkipLink';
+import { AboutSection } from './sections/AboutSection';
 import { HeroSection } from './sections/HeroSection';
+import { SkillsSection } from './sections/SkillsSection';
 
 interface SectionPlaceholder {
   id: string;
@@ -15,31 +17,14 @@ interface SectionPlaceholder {
   surface?: boolean;
 }
 
-const plannedSections: SectionPlaceholder[] = [
-  {
-    id: 'about',
-    index: '01',
-    eyebrow: 'About',
-    title: 'Engineering perspective',
-    description:
-      'Section shell reserved for Milestone 3 — engineering narrative, full-stack approach, and applied AI focus.',
-    surface: true,
-  },
-  {
-    id: 'skills',
-    index: '02',
-    eyebrow: 'Capabilities',
-    title: 'Skills & technologies',
-    description:
-      'Section shell reserved for Milestone 3 — structured technical matrix across frontend, backend, and data systems.',
-  },
+const upcomingSections: SectionPlaceholder[] = [
   {
     id: 'projects',
     index: '03',
     eyebrow: 'Selected Work',
     title: 'Featured projects',
     description:
-      'Section shell reserved for Milestone 3 — AgriNuru, SolarFlow, and Grocerio Analytics.',
+      'Section shell reserved for Milestone 4 — AgriNuru, SolarFlow and Grocerio Analytics.',
     surface: true,
   },
   {
@@ -69,8 +54,10 @@ export default function App() {
 
       <main id="main-content" tabIndex={-1}>
         <HeroSection />
+        <AboutSection />
+        <SkillsSection />
 
-        {plannedSections.map((section) => (
+        {upcomingSections.map((section) => (
           <section
             key={section.id}
             id={section.id}
