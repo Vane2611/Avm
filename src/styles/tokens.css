@@ -1,0 +1,81 @@
+:root {
+  /* Core Editorial Palette */
+  --color-ivory: #F5F0E8;
+  --color-cream: #FAF7F2;
+  --color-beige: #E8DCCB;
+  --color-sand: #C8AE96;
+  --color-taupe: #92765F;
+  --color-espresso: #40352E;
+
+  /* Semantic Surface & Ink Tokens */
+  --color-bg-primary: var(--color-ivory);
+  --color-bg-surface: var(--color-cream);
+  --color-bg-muted: var(--color-beige);
+  --color-bg-backdrop: rgba(250, 247, 242, 0.92);
+
+  --color-ink-primary: var(--color-espresso);
+  /* Darkened warm umber ensures >= 4.5:1 WCAG AA contrast for small text on Ivory/Cream */
+  --color-ink-secondary: #5C4B3F;
+  /* Taupe reserved for large display accents, icons, and decorative eyebrows */
+  --color-ink-muted: var(--color-taupe);
+  --color-ink-inverse: var(--color-cream);
+
+  --color-border-subtle: rgba(200, 174, 150, 0.55);
+  --color-border-strong: var(--color-sand);
+
+  /* Typography Families */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: clamp(1.25rem, 1.5vw, 1.45rem);
+  --text-xl: clamp(1.5rem, 2.2vw, 2rem);
+  --text-2xl: clamp(2rem, 3.2vw, 2.75rem);
+  --text-display: clamp(2.75rem, 5.5vw, 4.5rem);
+
+  /* Line Heights & Tracking */
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.06em;
+  --tracking-eyebrow: 0.16em;
+
+  /* Spacing System (8px rhythm) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Layout & Container Tokens */
+  --container-max: 70rem;
+  --container-px: clamp(1.25rem, 4vw, 2.5rem);
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+  --grid-gap: clamp(1.5rem, 3vw, 2.5rem);
+
+  /* Radii & Borders */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --border-hairline: 1px solid var(--color-border-subtle);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+}
