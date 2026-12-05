@@ -6,6 +6,7 @@ import { SectionHeader } from './components/ui/SectionHeader';
 import { SkipLink } from './components/ui/SkipLink';
 import { AboutSection } from './sections/AboutSection';
 import { HeroSection } from './sections/HeroSection';
+import { ProjectsSection } from './sections/ProjectsSection';
 import { SkillsSection } from './sections/SkillsSection';
 
 interface SectionPlaceholder {
@@ -19,21 +20,12 @@ interface SectionPlaceholder {
 
 const upcomingSections: SectionPlaceholder[] = [
   {
-    id: 'projects',
-    index: '03',
-    eyebrow: 'Selected Work',
-    title: 'Featured projects',
-    description:
-      'Section shell reserved for Milestone 4 — AgriNuru, SolarFlow and Grocerio Analytics.',
-    surface: true,
-  },
-  {
     id: 'experience',
     index: '04',
     eyebrow: 'Background',
     title: 'Experience & education',
     description:
-      'Section shell reserved for Milestone 4 — verified engineering experience and academic credentials.',
+      'Section shell reserved for Milestone 5 — verified engineering experience and academic credentials.',
   },
   {
     id: 'contact',
@@ -41,7 +33,7 @@ const upcomingSections: SectionPlaceholder[] = [
     eyebrow: 'Correspondence',
     title: 'Get in touch',
     description:
-      'Section shell reserved for Milestone 4 — direct contact channels and verified correspondence links.',
+      'Section shell reserved for Milestone 5 — direct contact channels and verified correspondence links.',
     surface: true,
   },
 ];
@@ -56,6 +48,7 @@ export default function App() {
         <HeroSection />
         <AboutSection />
         <SkillsSection />
+        <ProjectsSection />
 
         {upcomingSections.map((section) => (
           <section

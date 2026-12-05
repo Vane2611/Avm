@@ -39,16 +39,21 @@ export interface ProjectLink {
   kind: 'github' | 'live' | 'case-study';
 }
 
+export type ProjectMotif = 'agrinuru' | 'solarflow' | 'grocerio';
+
 export interface Project {
   id: string;
   index: string;
+  name: string;
   title: string;
-  subtitle: string;
   domain: string;
-  summary: string;
-  technicalHighlights: string[];
+  description: string;
+  purpose: string;
+  focus: string;
   technologies: string[];
   links: ProjectLink[];
+  motif: ProjectMotif;
+  linkStatusNote?: string;
 }
 
 export interface ExperienceItem {
